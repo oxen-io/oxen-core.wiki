@@ -1,13 +1,3 @@
-## Release 9.2.0
-
-<a href="https://linkify.me/jeB5h3r"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/jeB5h3r">Oxen for Windows</a>
-
-<a href="https://github.com/oxen-io/oxen-core/releases/download/v9.2.0/oxen-macos-9.2.0.tar.xz"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/oxen-io/oxen-core/releases/download/v9.2.0/oxen-macos-9.2.0.tar.xz">Oxen for Mac</a>
-
-<a href="https://github.com/oxen-io/oxen-core/releases/download/v9.2.0/oxen-linux-x86_64-9.2.0.tar.xz"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/oxen-io/oxen-core/releases/download/v9.2.0/oxen-linux-x86_64-9.2.0.tar.xz">Oxen for Linux</a>
-
-
-
 [![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
 [![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
 [![Github Releases All](https://img.shields.io/github/downloads/winmerge/winmerge/total.svg)](https://github.com/WinMerge/winmerge/releases/latest)
